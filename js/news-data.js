@@ -1,5 +1,13 @@
 window.PDC_NEWS = [
   {
+    "title": "PDC v3.3.4: Safer Consolidation and a RandomX Cleanup",
+    "link": "https://medium.com/@privacydatacoin/pdc-v3-3-4-safer-consolidation-and-a-randomx-cleanup-b25b861edcdf",
+    "date": "Wed, 02 Dec 2026 07:30:27 GMT",
+    "date_label": "02 Dec 2026",
+    "summary": "A recommended update. v3.3.4 lets output consolidation stay under the 80-input soft limit, and it cleans up RandomX resource lifetime. Not a hard fork. Disclosure: I’m ArqTras, the developer of Privacy Data Coin (PDC). T…",
+    "img": "https://cdn-images-1.medium.com/max/1024/1*JQ10A5EKgjV3YZ5zfHqsMw.png"
+  },
+  {
     "title": "AI Answers, a New iOS Beta Build, and Multi-Asset Funding for PDC",
     "link": "https://medium.com/@privacydatacoin/ai-answers-a-new-ios-beta-build-and-multi-asset-funding-for-pdc-c1591283aa40",
     "date": "Wed, 18 Nov 2026 22:50:17 GMT",
@@ -70,13 +78,5 @@ window.PDC_NEWS = [
     "date_label": "22 Oct 2026",
     "summary": "PDC Oracle: How Privacy Data Coin Publishes Prices You Can Verify A signed, off-chain USD price feed for Trade, plus a paid attestation that carries confidential-asset supply data to EVM contracts, explained step by step…",
     "img": "https://cdn-images-1.medium.com/max/1024/1*3sV4xoAEpbR2s5p9UQaPHg.png"
-  },
-  {
-    "title": "PDC v3.0.0: Hard Fork 8 at Height 50,000, and Why Every Node Needs to Upgrade",
-    "link": "https://medium.com/@privacydatacoin/pdc-v3-0-0-hard-fork-8-at-height-50-000-and-why-every-node-needs-to-upgrade-ad06dd479542",
-    "date": "Tue, 20 Oct 2026 01:06:02 GMT",
-    "date_label": "20 Oct 2026",
-    "summary": "PDC v3.0.0: Hard Fork 8 at Height 50,000, and Why Every Node Needs to Upgrade What changes in Privacy Data Coin with build 3.0.0.11, who has to act, and what happens to nodes that stay on 2.4.x Disclosure: I’m ArqTras, t…",
-    "img": "https://cdn-images-1.medium.com/max/1024/1*YmZ_SWtJkowuv0o59E7ipg.png"
   }
 ];
