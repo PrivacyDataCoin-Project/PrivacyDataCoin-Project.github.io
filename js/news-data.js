@@ -1,5 +1,13 @@
 window.PDC_NEWS = [
   {
+    "title": "PDC v3.3.5: Optional ZeroMQ Notifications for Nodes and Wallets",
+    "link": "https://medium.com/@privacydatacoin/pdc-v3-3-5-optional-zeromq-notifications-for-nodes-and-wallets-b2d0dc34e005",
+    "date": "Thu, 10 Dec 2026 20:23:50 GMT",
+    "date_label": "10 Dec 2026",
+    "summary": "A recommended, not-a-hard-fork update. The node can now push new-block and new-transaction notices instead of waiting to be asked. A recommended update. v3.3.5 lets a PDC node push a short notice when a new block or tran…",
+    "img": "https://cdn-images-1.medium.com/max/1024/1*R-sVfrCYdpSenw7MWZI-cg.png"
+  },
+  {
     "title": "PDC v3.3.4: Safer Consolidation and a RandomX Cleanup",
     "link": "https://medium.com/@privacydatacoin/pdc-v3-3-4-safer-consolidation-and-a-randomx-cleanup-b25b861edcdf",
     "date": "Wed, 02 Dec 2026 07:30:27 GMT",
@@ -70,13 +78,5 @@ window.PDC_NEWS = [
     "date_label": "23 Oct 2026",
     "summary": "A recommended update on top of v3.0.0. Not a hard fork, but hard fork 8 still needs build 11 or newer before block 50,000 Disclosure: I’m ArqTras, the developer of Privacy Data Coin (PDC). This is a technical release not…",
     "img": "https://cdn-images-1.medium.com/max/1024/1*KttK6dyHaVTVzlg-_nxanA.png"
-  },
-  {
-    "title": "PDC Oracle: How Privacy Data Coin Publishes Prices You Can Verify",
-    "link": "https://medium.com/@privacydatacoin/pdc-oracle-how-privacy-data-coin-publishes-prices-you-can-verify-8b21e9c61970",
-    "date": "Thu, 22 Oct 2026 19:08:46 GMT",
-    "date_label": "22 Oct 2026",
-    "summary": "PDC Oracle: How Privacy Data Coin Publishes Prices You Can Verify A signed, off-chain USD price feed for Trade, plus a paid attestation that carries confidential-asset supply data to EVM contracts, explained step by step…",
-    "img": "https://cdn-images-1.medium.com/max/1024/1*3sV4xoAEpbR2s5p9UQaPHg.png"
   }
 ];
