@@ -1,5 +1,13 @@
 window.PDC_NEWS = [
   {
+    "title": "Why Is Part of My PDC Balance Locked? Outputs, Change and the 10-Block Rule",
+    "link": "https://medium.com/@privacydatacoin/why-is-part-of-my-pdc-balance-locked-outputs-change-and-the-10-block-rule-999f0f357680",
+    "date": "Tue, 15 Dec 2026 21:55:33 GMT",
+    "date_label": "15 Dec 2026",
+    "summary": "You sent a few PDC and most of your balance went locked for a while. Here is what the Privacy Data Coin wallet is doing, how to check it in the CLI, and how consolidating outputs can help. You sent 5 PDC, and a moment la…",
+    "img": "https://cdn-images-1.medium.com/max/1024/1*h4ScXtFaVAPBMXddARQdZA.png"
+  },
+  {
     "title": "PDC v3.3.5: Optional ZeroMQ Notifications for Nodes and Wallets",
     "link": "https://medium.com/@privacydatacoin/pdc-v3-3-5-optional-zeromq-notifications-for-nodes-and-wallets-b2d0dc34e005",
     "date": "Thu, 10 Dec 2026 20:23:50 GMT",
@@ -70,13 +78,5 @@ window.PDC_NEWS = [
     "date_label": "27 Oct 2026",
     "summary": "Chat on matrix.privacydatacoin.com — your Matrix user is @alias:privacydatacoin.com, proven with a wallet signature, not a public signup form Disclosure: I’m ArqTras, the developer of Privacy Data Coin (PDC). This is a t…",
     "img": "https://cdn-images-1.medium.com/max/1024/1*JIJXelpzZe7jEPlHNcg4Vg.png"
-  },
-  {
-    "title": "PDC v3.1.0: Clearer Wallet Assets, a USD Portfolio Total and New Node Console Commands",
-    "link": "https://medium.com/@privacydatacoin/pdc-v3-1-0-clearer-wallet-assets-a-usd-portfolio-total-and-new-node-console-commands-7b3b0c52f699",
-    "date": "Fri, 23 Oct 2026 08:27:32 GMT",
-    "date_label": "23 Oct 2026",
-    "summary": "A recommended update on top of v3.0.0. Not a hard fork, but hard fork 8 still needs build 11 or newer before block 50,000 Disclosure: I’m ArqTras, the developer of Privacy Data Coin (PDC). This is a technical release not…",
-    "img": "https://cdn-images-1.medium.com/max/1024/1*KttK6dyHaVTVzlg-_nxanA.png"
   }
 ];
