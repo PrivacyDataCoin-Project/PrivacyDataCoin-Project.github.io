@@ -1,5 +1,13 @@
 window.PDC_NEWS = [
   {
+    "title": "PDC v3.3.6: Wallet RPC Changes, Output Selection and GUI Fixes",
+    "link": "https://medium.com/@privacydatacoin/pdc-v3-3-6-wallet-rpc-output-selection-gui-fixes-dd16d599ef51",
+    "date": "Thu, 17 Dec 2026 10:25:32 GMT",
+    "date_label": "17 Dec 2026",
+    "summary": "A recommended update for Privacy Data Coin wallets and nodes. Not a hard fork, but wallet RPC operators and anyone using encrypt_data should read the compatibility notes first. Privacy Data Coin v3.3.6 (build 21) was pub…",
+    "img": "https://cdn-images-1.medium.com/max/1024/1*p2kS95pz-SoM9FEJrnrzVg.png"
+  },
+  {
     "title": "Why Is Part of My PDC Balance Locked? Outputs, Change and the 10-Block Rule",
     "link": "https://medium.com/@privacydatacoin/why-is-part-of-my-pdc-balance-locked-outputs-change-and-the-10-block-rule-999f0f357680",
     "date": "Tue, 15 Dec 2026 21:55:33 GMT",
@@ -70,13 +78,5 @@ window.PDC_NEWS = [
     "date_label": "30 Oct 2026",
     "summary": "Community escrow at funding.privacydatacoin.com — TIP Bot, refreshed site &amp; docs, countdown to HF8 Disclosure: I’m ArqTras, the developer of Privacy Data Coin (PDC). This is a technical walkthrough written by the pro…",
     "img": "https://cdn-images-1.medium.com/max/1024/1*aI2sP2fie8TZa82ERvkiqA.png"
-  },
-  {
-    "title": "PDC Messenger: Claim a Matrix Account With Your On-Chain Alias",
-    "link": "https://medium.com/@privacydatacoin/pdc-messenger-claim-a-matrix-account-with-your-on-chain-alias-b72ebb965265",
-    "date": "Tue, 27 Oct 2026 22:43:18 GMT",
-    "date_label": "27 Oct 2026",
-    "summary": "Chat on matrix.privacydatacoin.com — your Matrix user is @alias:privacydatacoin.com, proven with a wallet signature, not a public signup form Disclosure: I’m ArqTras, the developer of Privacy Data Coin (PDC). This is a t…",
-    "img": "https://cdn-images-1.medium.com/max/1024/1*JIJXelpzZe7jEPlHNcg4Vg.png"
   }
 ];
