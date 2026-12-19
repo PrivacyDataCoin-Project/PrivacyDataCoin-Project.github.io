@@ -1,5 +1,13 @@
 window.PDC_NEWS = [
   {
+    "title": "Privacy Data Coin (PDC) Is Now Listed on MiningPoolStats",
+    "link": "https://medium.com/@privacydatacoin/pdc-listed-on-miningpoolstats-randomarq-cpu-mining-6160240c00c2",
+    "date": "Sat, 19 Dec 2026 00:07:03 GMT",
+    "date_label": "19 Dec 2026",
+    "summary": "Track PDC pools, hashrate and blocks for RandomARQ CPU mining in one place PDC now has its own page on MiningPoolStats. If you mine PDC, or are thinking about it, this is the quickest way to compare pools and see what th…",
+    "img": "https://cdn-images-1.medium.com/max/1024/1*YmRH_KcTs9cLn_fA7Fmsfw.png"
+  },
+  {
     "title": "PDC v3.3.6: Wallet RPC Changes, Output Selection and GUI Fixes",
     "link": "https://medium.com/@privacydatacoin/pdc-v3-3-6-wallet-rpc-output-selection-gui-fixes-dd16d599ef51",
     "date": "Thu, 17 Dec 2026 10:25:32 GMT",
@@ -70,13 +78,5 @@ window.PDC_NEWS = [
     "date_label": "02 Nov 2026",
     "summary": "Block 50,001 at 15:01 CET on 2 Nov — what changed and what to check on your node. Disclosure: I’m ArqTras, the developer of Privacy Data Coin (PDC). This is a technical walkthrough written by the project, not independent…",
     "img": "https://cdn-images-1.medium.com/max/1024/1*-HJmn4E7KYNmFjp33Y8U5Q.png"
-  },
-  {
-    "title": "PDC Funding: Community Escrow for Work on Privacy Data Coin",
-    "link": "https://medium.com/@privacydatacoin/pdc-funding-community-escrow-for-work-on-privacy-data-coin-19bd8a419321",
-    "date": "Fri, 30 Oct 2026 00:58:58 GMT",
-    "date_label": "30 Oct 2026",
-    "summary": "Community escrow at funding.privacydatacoin.com — TIP Bot, refreshed site &amp; docs, countdown to HF8 Disclosure: I’m ArqTras, the developer of Privacy Data Coin (PDC). This is a technical walkthrough written by the pro…",
-    "img": "https://cdn-images-1.medium.com/max/1024/1*aI2sP2fie8TZa82ERvkiqA.png"
   }
 ];
