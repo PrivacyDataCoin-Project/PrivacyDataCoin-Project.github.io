@@ -1,5 +1,13 @@
 window.PDC_NEWS = [
   {
+    "title": "PDC v3.3.7: ARM64 Node Fix, Seed Restore During Sync and Wallet Hardening",
+    "link": "https://medium.com/@privacydatacoin/pdc-v3-3-7-arm64-lmdb-fix-seed-restore-wallet-hardening-a6c817535edb",
+    "date": "Mon, 21 Dec 2026 23:32:47 GMT",
+    "date_label": "21 Dec 2026",
+    "summary": "A recommended maintenance update for Privacy Data Coin nodes and wallets. No hard fork, compatible with v3.3.6 wallets and chain data. Privacy Data Coin v3.3.7 (build 22) was published on 22 December 2026. It is a small …",
+    "img": "https://cdn-images-1.medium.com/max/1024/1*fLZDWScoDETgn8gEqvOEpA.png"
+  },
+  {
     "title": "Privacy Data Coin (PDC) Is Now Listed on MiningPoolStats",
     "link": "https://medium.com/@privacydatacoin/pdc-listed-on-miningpoolstats-randomarq-cpu-mining-6160240c00c2",
     "date": "Sat, 19 Dec 2026 00:07:03 GMT",
@@ -70,13 +78,5 @@ window.PDC_NEWS = [
     "date_label": "03 Nov 2026",
     "summary": "A wallet and node update: safer decoy picking for spends, compact sync fixes and audit hardening. Build 13, not a hard fork. A wallet and node update: safer decoy picking for spends, compact sync fixes and audit hardenin…",
     "img": "https://cdn-images-1.medium.com/max/800/1*erDZmmKkrJFbi2ODPNyRFw@2x.jpeg"
-  },
-  {
-    "title": "Hard Fork 8 is live on the PDC network",
-    "link": "https://medium.com/@privacydatacoin/hard-fork-8-is-live-on-the-pdc-network-8eba8516cc5b",
-    "date": "Mon, 02 Nov 2026 20:23:14 GMT",
-    "date_label": "02 Nov 2026",
-    "summary": "Block 50,001 at 15:01 CET on 2 Nov — what changed and what to check on your node. Disclosure: I’m ArqTras, the developer of Privacy Data Coin (PDC). This is a technical walkthrough written by the project, not independent…",
-    "img": "https://cdn-images-1.medium.com/max/1024/1*-HJmn4E7KYNmFjp33Y8U5Q.png"
   }
 ];
