@@ -1,5 +1,13 @@
 window.PDC_NEWS = [
   {
+    "title": "PDC in December 2026: Four Releases, Block 100,000 and a New Pool Dashboard",
+    "link": "https://medium.com/@privacydatacoin/pdc-december-2026-releases-block-100000-pool-dashboard-e326477fac9f",
+    "date": "Tue, 29 Dec 2026 12:43:06 GMT",
+    "date_label": "29 Dec 2026",
+    "summary": "What changed in Privacy Data Coin this month, from v3.3.4 to v3.3.7, and what each change means for node operators, wallet users and miners. Most of what changed in Privacy Data Coin this December is the kind of thing yo…",
+    "img": "https://cdn-images-1.medium.com/max/1024/1*cZxXRGl1HKLS9G4xPsLCyw.png"
+  },
+  {
     "title": "PDC v3.3.7: ARM64 Node Fix, Seed Restore During Sync and Wallet Hardening",
     "link": "https://medium.com/@privacydatacoin/pdc-v3-3-7-arm64-lmdb-fix-seed-restore-wallet-hardening-a6c817535edb",
     "date": "Mon, 21 Dec 2026 23:32:47 GMT",
@@ -70,13 +78,5 @@ window.PDC_NEWS = [
     "date_label": "08 Nov 2026",
     "summary": "A recommended node and wallet update with three fixes ported from Zano, new fast-sync snapshots near the current chain tip, and a stricter minimum peer version. Not a hard fork. Disclosure: I’m ArqTras, the developer of …",
     "img": "https://cdn-images-1.medium.com/max/1024/1*nZFMECo0cc86tOmfmLvWNQ.png"
-  },
-  {
-    "title": "A wallet and node update: safer decoy picking for spends, compact sync fixes and audit hardening.",
-    "link": "https://medium.com/@privacydatacoin/a-wallet-and-node-update-safer-decoy-picking-for-spends-compact-sync-fixes-and-audit-hardening-a70d02e8a48e",
-    "date": "Tue, 03 Nov 2026 12:21:55 GMT",
-    "date_label": "03 Nov 2026",
-    "summary": "A wallet and node update: safer decoy picking for spends, compact sync fixes and audit hardening. Build 13, not a hard fork. A wallet and node update: safer decoy picking for spends, compact sync fixes and audit hardenin…",
-    "img": "https://cdn-images-1.medium.com/max/800/1*erDZmmKkrJFbi2ODPNyRFw@2x.jpeg"
   }
 ];
